@@ -1,0 +1,53 @@
+Package: linux-headers-7.3.8-noam
+Source: linux-upstream
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: root <root@kal-systemproductname>
+Installed-Size: 58895
+Section: kernel
+Priority: optional
+Homepage: https://www.kernel.org/
+Description: Linux kernel headers for 7.3.8-noam on amd64
+ This package provides kernel header files for 7.3.8-noam on amd64
+ .
+ This is useful for people who need to build external modules
+Filename: pool/main/linux-headers-7.3.8-noam_7.3.8-1_amd64.deb
+Size: 10046916
+SHA256: 77c8ee7278590abeb82e1284d7d841afa720d66065d9cf882fc0158645735757
+
+Package: linux-image-7.3.8-noam
+Source: linux-upstream
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: root <root@kal-systemproductname>
+Installed-Size: 55474
+Section: kernel
+Priority: optional
+Homepage: https://www.kernel.org/
+Description: Linux kernel, version 7.3.8-noam
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 7.3.8-noam.
+Filename: pool/main/linux-image-7.3.8-noam_7.3.8-1_amd64.deb
+Size: 46443796
+SHA256: b39ecf754a39819f89f2142fe452fa590e1e02e4719a5ba6341b756b1b35570a
+
+Package: noam-desktop-defaults
+Version: 7.3.8-1
+Architecture: all
+Maintainer: NoamLinux <noam-apt@users.noreply.github.com>
+Depends: gnome-keyring, libpam-gnome-keyring, at-spi2-core, python3
+Description: Noam workstation desktop defaults, hardware helpers and history integration
+Filename: pool/main/noam-desktop-defaults_7.3.8-1_all.deb
+Size: 17516
+SHA256: 13f23a32097a6d1307b7e88d69779f08487f43546e31f3605888a9739267a7f3
+
+Package: noam-kernel-amd64
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: NoamLinux <noam-apt@users.noreply.github.com>
+Depends: linux-image-7.3.8-noam (= 7.3.8-1), linux-headers-7.3.8-noam (= 7.3.8-1)
+Description: Tracks the generic Noam kernel image and matching headers
+Filename: pool/main/noam-kernel-amd64_7.3.8-1_amd64.deb
+Size: 732
+SHA256: 49f53f1e1208ce7a2c6aa106dd395066fd83654d2015169c4c590754cf6f81ac
+

@@ -1,0 +1,29 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: candidate
+Components: main
+Date: Mon, 21 Dec 2026 18:05:58 +0000
+Label: NoamLinux
+Origin: NoamLinux
+Suite: candidate
+MD5Sum:
+ e8c473a149b03c9c908bd4a135134e93             1940 main/binary-amd64/Packages
+ d7124a7494ba0890c23abfc064022d8a              812 main/binary-amd64/Packages.gz
+SHA1:
+ aa6c4fd2bd118e75081aa0de883dabe793d2de57             1940 main/binary-amd64/Packages
+ fd8e961533031d4eb280b251a287d8924cf5245e              812 main/binary-amd64/Packages.gz
+SHA256:
+ a8e043a1b9b3f3d9dcd478e3e89b823c334618f9fab90b1964fb6332b1144c35             1940 main/binary-amd64/Packages
+ 1997e1ed4049884907b24185de7aea187c7ba49c768b4fba9a3cdbd549a3e4bf              812 main/binary-amd64/Packages.gz
+SHA512:
+ 4482ae0ae9f8ffcce778355fcf5b53121a543790ce4b915bbe5f914eeb30a131c7c99f3c6b5751a00486fefb04c71af01a07c3f7f3273ce379d8aa94b90f6b4c             1940 main/binary-amd64/Packages
+ 06b7124402e1a0aade13b518013e6a6acd8d3b095427399beadf9147723efef7748fa83bfbf2d822bc073c76b9830dde86cda823f9a47d055789e88fd293344f              812 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSuwt5OxbFp5VGqOGHEL4vBeqKXFQUCaylqhgAKCRDEL4vBeqKX
+FQZkAQDe3bopeUUSouOL3opSOVZn2t7DEy8LknJV5ZCE9gDOLwD+Jyj8SOGHPMMS
+Mk2sEfezGJI6L1p3Oxc0Ma4UbzjZ5Ag=
+=8y0C
+-----END PGP SIGNATURE-----
